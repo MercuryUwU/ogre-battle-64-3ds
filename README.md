@@ -4,8 +4,6 @@
 
 The N64 strategy RPG, running natively on your New 3DS or New 2DS XL at 30 frames per second.
 
-**Website:** https://mercuryuwu.github.io/ogre-battle-64-3ds/
-
 ![cover](images/cover.png)
 
 ## Support
