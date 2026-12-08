@@ -58,12 +58,12 @@ ol.queue li.here{color:var(--accent);font-weight:800}
 footer{padding:28px 0 48px;color:var(--muted);font-size:.88rem}
 </style></head><body>
 <header class="hero"><div class="wrap">
-<img class="icon" src="images/icon.png" alt="App icon">
+<img class="icon" src="images/icon-spin.gif" alt="App icon">
 <div style="flex:1;min-width:260px">
-<div class="badges"><span class="badge hot">BETA</span><span class="badge">Version 0.1</span><span class="badge">New 3DS / New 2DS XL</span><span class="badge">Game 2 of 51</span></div>
+<div class="badges"><span class="badge hot">BETA</span><span class="badge">Version 0.2</span><span class="badge">New 3DS / New 2DS XL</span><span class="badge">Game 2 of 51</span></div>
 <h1>Ogre Battle 64: Person of Lordly Caliber <span style="color:var(--muted);font-weight:500">for 3DS</span></h1>
 <p class="sub">The N64 strategy RPG, running natively on your New 3DS or New 2DS XL at 30 frames per second.</p>
-<a class="btn primary" href="downloads/OgreBattle64-3DS-v0.1.zip">Download v0.1 (.zip, 12 MB)</a>
+<a class="btn primary" href="downloads/OgreBattle64-3DS-v0.2.zip">Download v0.2 (.zip, 12 MB)</a>
 <a class="btn" href="#bugs">Report a bug</a>
 <a class="btn" href="https://ko-fi.com/mercuryuwu">☕ Ko-fi</a>
 </div></div>
@@ -76,13 +76,13 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:.88rem}
 <section id="about"><h2>What is this?</h2><p><strong>Ogre Battle 64: Person of Lordly Caliber</strong> (1999) is a real-time strategy RPG for the Nintendo 64. You lead an army of units across big maps and make choices that change the story.</p>
 <p>This is <strong>not an emulator</strong>. The game's code was translated ("recompiled") into a normal 3DS app, based on the <a href="https://github.com/lfarroco/ogre-battle-64-recomp">Ogre Battle 64 PC recompilation</a>. The graphics are drawn by a 3DS version of the RT64 renderer. That's why it can run at the game's full 30 frames per second on a New 3DS.</p>
 <p>You still need your own copy of the game: the app reads the graphics, music and text from your ROM.</p></section>
-<section id="screens"><h2>Screenshots</h2><div class="shots"><figure><img src="images/cover.png" alt="Original N64 box art" loading="lazy"><figcaption>Original N64 box art</figcaption></figure><figure><img src="images/title.jpg" alt="Title screen" loading="lazy"><figcaption>Title screen</figcaption></figure><figure><img src="images/cutscene.jpg" alt="Story scene" loading="lazy"><figcaption>Story scene</figcaption></figure><figure><img src="images/cathedral.jpg" alt="Cathedral" loading="lazy"><figcaption>Cathedral</figcaption></figure><figure><img src="images/town.jpg" alt="Town" loading="lazy"><figcaption>Town</figcaption></figure><figure><img src="images/castle-view.jpg" alt="Castle cutscene" loading="lazy"><figcaption>Castle cutscene</figcaption></figure><figure><img src="images/castle-gate.jpg" alt="Castle gate" loading="lazy"><figcaption>Castle gate</figcaption></figure></div><p style='color:var(--muted)'>Screenshots taken in the Azahar 3DS emulator running this exact app.</p></section>
+<section id="screens"><h2>Screenshots</h2><div class="shots"><figure><img src="images/cover.png" alt="Original N64 box art" loading="lazy"><figcaption>Original N64 box art</figcaption></figure><figure><img src="images/title.jpg" alt="Title screen" loading="lazy"><figcaption>Title screen</figcaption></figure><figure><img src="images/dialogue.jpg" alt="Speech bubbles, fixed in 0.2" loading="lazy"><figcaption>Speech bubbles, fixed in 0.2</figcaption></figure><figure><img src="images/cutscene.jpg" alt="Story scene" loading="lazy"><figcaption>Story scene</figcaption></figure><figure><img src="images/cathedral.jpg" alt="Cathedral" loading="lazy"><figcaption>Cathedral</figcaption></figure><figure><img src="images/town.jpg" alt="Town" loading="lazy"><figcaption>Town</figcaption></figure><figure><img src="images/castle-view.jpg" alt="Castle cutscene" loading="lazy"><figcaption>Castle cutscene</figcaption></figure><figure><img src="images/castle-gate.jpg" alt="Castle gate" loading="lazy"><figcaption>Castle gate</figcaption></figure></div><p style='color:var(--muted)'>Screenshots taken in the Azahar 3DS emulator running this exact app.</p></section>
 <section id="support"><h2>Support the project</h2>
 <div class="kofi"><a class="btn primary" href="https://ko-fi.com/mercuryuwu">☕ Support me on Ko-fi</a>
 <p style="margin:0">Donations are very much appreciated, but never required. Everything here is and stays free.</p></div>
 </section>
 <section id="download"><h2>Download</h2>
-<p><a class="btn primary" href="downloads/OgreBattle64-3DS-v0.1.zip">Download v0.1 (.zip, 12 MB)</a></p>
+<p><a class="btn primary" href="downloads/OgreBattle64-3DS-v0.2.zip">Download v0.2 (.zip, 12 MB)</a></p>
 <p><strong>No game is included.</strong> You need your own copy of the game, dumped from your own cartridge. Please don't ask for ROMs, and don't share them in issues.</p>
 
 </section>
@@ -108,7 +108,7 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:.88rem}
 <table><tr><th>Option</th><th>What it does</th></tr><tr><td><strong>SELECT</strong></td><td>Opens the settings menu on the bottom screen.</td></tr><tr><td><strong>Saving</strong></td><td>Save in the game like on the N64. Saves are kept in <code>/3ds/ogre64/saves/</code>.</td></tr></table>
 </section>
 <section id="needs"><h2>Requirements</h2><ul><li><strong>New 3DS, New 3DS XL or New 2DS XL.</strong> Old 3DS, 3DS XL and 2DS are <strong>not tested</strong> and will most likely be too slow.</li><li>Custom firmware (Luma3DS) and FBI to install the .cia, or the Homebrew Launcher for the .3dsx.</li><li>Your own ROM of the game: USA, Revision 1.</li><li>Tested on a <strong>New 2DS XL</strong> and in the Azahar 3DS emulator. Other New 3DS models should work the same but haven't been tested.</li></ul></section>
-<section id="issues"><h2>Known issues</h2><ul><li><strong>Text bubbles</strong> (the speech boxes in conversations) don't show correctly yet. We're working on it.</li><li>When the world map scrolls, bits of the map can show outside the edges of the picture.</li><li>Old 3DS models are not tested.</li><li>This is a beta: other small graphics or sound bugs can happen. Please report them!</li></ul></section>
+<section id="issues"><h2>Known issues</h2><ul><li><strong>Fixed in 0.2:</strong> the row of white dashes under speech bubbles is gone, and new scenes no longer make the sound freeze for a moment.</li><li>Sound can still dip for a moment on some scene loads.</li><li>When the world map scrolls, bits of the map can show outside the edges of the picture.</li><li>Old 3DS models are not tested.</li><li>This is a beta: other small graphics or sound bugs can happen. Please report them!</li></ul></section>
 <section id="faq"><h2>FAQ</h2><details><summary>Where do I get the game?</summary><p>From your own cartridge. You need to dump (copy) your own N64 cartridge. We can't help with finding ROMs online, and ROMs are never included here.</p></details><details><summary>It can&#x27;t find my ROM.</summary><p>Make sure it's the USA Revision 1 version, that it is unzipped (not .zip or .7z), and that it is in <code>/3ds/ogre64/</code>.</p></details><details><summary>Is this an emulator?</summary><p>No. The game's code was converted into a real 3DS program. That is why it runs much faster than an emulator would.</p></details><details><summary>Where are my saves?</summary><p>In <code>/3ds/ogre64/saves/</code>. Back up that folder to keep them.</p></details><details><summary>Do I need the .cia AND the .3dsx?</summary><p>No, just one. The .cia is easier because it gets its own HOME Menu icon.</p></details><details><summary>How do I update?</summary><p>Download the new version and install the new .cia over the old one with FBI. Your saves stay.</p></details></section>
 <section id="bugs"><h2>Report a bug</h2>
 <p>Found a problem? Please tell us! Click the button, fill in the short form and attach a photo or the log file if you can.</p>

@@ -1,10 +1,10 @@
 # Ogre Battle 64: Person of Lordly Caliber for 3DS
 
-> **BETA, version 0.1.** You can play through the story, but there are still bugs (see Known issues). Please report anything odd.
+> **BETA, version 0.2.** You can play through the story, but there are still bugs (see Known issues). Please report anything odd.
 
 The N64 strategy RPG, running natively on your New 3DS or New 2DS XL at 30 frames per second.
 
-![cover](images/cover.png)
+<p><img src="images/cover.png" alt="Box cover" height="260"> <img src="images/icon-spin.gif" alt="App icon" height="260"></p>
 
 ## Support
 
@@ -12,7 +12,7 @@ Donations are very much appreciated, but never required: ☕ [ko-fi.com/mercuryu
 
 ## Download
 
-- [Download v0.1 (.zip, 12 MB)](downloads/OgreBattle64-3DS-v0.1.zip)
+- [Download v0.2 (.zip, 12 MB)](downloads/OgreBattle64-3DS-v0.2.zip)
 
 **No game is included.** You need your own copy of the game, dumped from your own cartridge. Please don't ask for ROMs or share them in issues.
 
@@ -76,7 +76,8 @@ Your 3DS needs custom firmware (Luma3DS). Guide: https://3ds.hacks.guide/
 
 ## Known issues
 
-- **Text bubbles** (the speech boxes in conversations) don't show correctly yet. We're working on it.
+- **Fixed in 0.2:** the row of white dashes under speech bubbles is gone, and new scenes no longer make the sound freeze for a moment.
+- Sound can still dip for a moment on some scene loads.
 - When the world map scrolls, bits of the map can show outside the edges of the picture.
 - Old 3DS models are not tested.
 - This is a beta: other small graphics or sound bugs can happen. Please report them!
