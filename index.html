@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ogre Battle 64: Person of Lordly Caliber for 3DS</title>
+<meta name="description" content="The N64 strategy RPG, running natively on your New 3DS or New 2DS XL at 30 frames per second.">
+<link rel="icon" href="images/icon.png">
+<style>
+:root{--bg:#0f1115;--card:#181b22;--line:#2a2f3a;--text:#e9ecf2;--muted:#a3abba;--accent:#e0b25a;--accent2:#9b1c2a55;--onaccent:#1d1205}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+header.hero{background:radial-gradient(1200px 400px at 20% -10%,var(--accent2),transparent 70%),linear-gradient(180deg,#151821,#0f1115);border-bottom:1px solid var(--line)}
+.hero .wrap{display:flex;gap:28px;align-items:center;padding:48px 20px 40px;flex-wrap:wrap}
+.hero img.icon{width:128px;height:128px;border-radius:24px;background:#fff1;box-shadow:0 10px 30px #0008}
+.hero h1{margin:0 0 6px;font-size:2.2rem;line-height:1.15}
+.hero p.sub{margin:0 0 14px;color:var(--muted);font-size:1.1rem}
+.badges{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.badge{font-size:.8rem;font-weight:700;letter-spacing:.03em;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:#ffffff0d}
+.badge.hot{background:var(--accent);color:var(--onaccent);border-color:transparent}
+.btn{display:inline-block;padding:11px 18px;border-radius:10px;font-weight:700;text-decoration:none;border:1px solid var(--line);color:var(--text);background:#ffffff0d;margin:4px 6px 4px 0}
+.btn.primary{background:var(--accent);color:var(--onaccent);border-color:transparent}
+.btn:hover{filter:brightness(1.12)}
+nav.toc{position:sticky;top:0;z-index:5;background:#0f1115ee;backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav.toc .wrap{display:flex;gap:16px;overflow-x:auto;padding:10px 20px;white-space:nowrap}
+nav.toc a{color:var(--muted);text-decoration:none;font-size:.92rem}
+nav.toc a:hover{color:var(--text)}
+section{padding:36px 0;border-bottom:1px solid var(--line)}
+h2{font-size:1.5rem;margin:0 0 14px}
+h3{font-size:1.1rem;margin:22px 0 8px}
+.warn{border:2px solid var(--accent);background:#ffffff08;border-radius:14px;padding:16px 18px;margin:24px 0 0}
+.warn strong{color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.card h3{margin-top:0}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
+.shots figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.shots img{display:block;width:100%;height:auto}
+.shots figcaption{padding:8px 12px;font-size:.88rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:600}
+code{background:#ffffff14;padding:1px 6px;border-radius:6px;font-size:.9em}
+ol.steps{padding-left:22px}
+ol.steps li{margin:6px 0}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:8px 0}
+summary{cursor:pointer;font-weight:600}
+.progress{display:flex;align-items:center;gap:14px;margin:8px 0 18px;flex-wrap:wrap}
+.bar{flex:1;min-width:200px;height:12px;border-radius:999px;background:#ffffff14;overflow:hidden}
+.bar span{display:block;height:100%;background:var(--accent)}
+ol.queue{columns:2 280px;column-gap:28px;padding-left:34px;margin:0}
+ol.queue li{break-inside:avoid;padding:3px 0;color:var(--muted)}
+ol.queue li.done{color:var(--text);font-weight:600}
+ol.queue li.here{color:var(--accent);font-weight:800}
+.tag{font-size:.72rem;font-weight:700;padding:2px 7px;border-radius:999px;margin-left:6px;background:#ffffff14;color:var(--text);vertical-align:middle}
+.tag.on{background:var(--accent);color:var(--onaccent)}
+.kofi{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+footer{padding:28px 0 48px;color:var(--muted);font-size:.88rem}
+</style></head><body>
+<header class="hero"><div class="wrap">
+<img class="icon" src="images/icon.png" alt="App icon">
+<div style="flex:1;min-width:260px">
+<div class="badges"><span class="badge hot">BETA</span><span class="badge">Version 0.1</span><span class="badge">New 3DS / New 2DS XL</span><span class="badge">Game 2 of 51</span></div>
+<h1>Ogre Battle 64: Person of Lordly Caliber <span style="color:var(--muted);font-weight:500">for 3DS</span></h1>
+<p class="sub">The N64 strategy RPG, running natively on your New 3DS or New 2DS XL at 30 frames per second.</p>
+<a class="btn primary" href="downloads/OgreBattle64-3DS-v0.1.zip">Download v0.1 (.zip, 12 MB)</a>
+<a class="btn" href="#bugs">Report a bug</a>
+<a class="btn" href="https://ko-fi.com/mercuryuwu">☕ Ko-fi</a>
+</div></div>
+<div class="wrap" style="padding-bottom:28px"><div class="warn"><strong>⚠ BETA.</strong> You can play through the story, but there are still bugs (see Known issues). Please report anything odd so it can be fixed!</div></div>
+</header>
+<nav class="toc"><div class="wrap">
+<a href="#about">About</a><a href="#screens">Screenshots</a><a href="#support">Support</a><a href="#download">Download</a><a href="#files">Files</a><a href="#install">Install</a><a href="#controls">Controls</a><a href="#needs">Requirements</a><a href="#issues">Known issues</a><a href="#faq">FAQ</a><a href="#bugs">Report a bug</a><a href="#progress">Progress</a><a href="#credits">Credits</a>
+</div></nav>
+<main class="wrap">
+<section id="about"><h2>What is this?</h2><p><strong>Ogre Battle 64: Person of Lordly Caliber</strong> (1999) is a real-time strategy RPG for the Nintendo 64. You lead an army of units across big maps and make choices that change the story.</p>
+<p>This is <strong>not an emulator</strong>. The game's code was translated ("recompiled") into a normal 3DS app, based on the <a href="https://github.com/lfarroco/ogre-battle-64-recomp">Ogre Battle 64 PC recompilation</a>. The graphics are drawn by a 3DS version of the RT64 renderer. That's why it can run at the game's full 30 frames per second on a New 3DS.</p>
+<p>You still need your own copy of the game: the app reads the graphics, music and text from your ROM.</p></section>
+<section id="screens"><h2>Screenshots</h2><div class="shots"><figure><img src="images/cover.png" alt="Original N64 box art" loading="lazy"><figcaption>Original N64 box art</figcaption></figure><figure><img src="images/title.jpg" alt="Title screen" loading="lazy"><figcaption>Title screen</figcaption></figure><figure><img src="images/cutscene.jpg" alt="Story scene" loading="lazy"><figcaption>Story scene</figcaption></figure><figure><img src="images/cathedral.jpg" alt="Cathedral" loading="lazy"><figcaption>Cathedral</figcaption></figure><figure><img src="images/town.jpg" alt="Town" loading="lazy"><figcaption>Town</figcaption></figure><figure><img src="images/castle-view.jpg" alt="Castle cutscene" loading="lazy"><figcaption>Castle cutscene</figcaption></figure><figure><img src="images/castle-gate.jpg" alt="Castle gate" loading="lazy"><figcaption>Castle gate</figcaption></figure></div><p style='color:var(--muted)'>Screenshots taken in the Azahar 3DS emulator running this exact app.</p></section>
+<section id="support"><h2>Support the project</h2>
+<div class="kofi"><a class="btn primary" href="https://ko-fi.com/mercuryuwu">☕ Support me on Ko-fi</a>
+<p style="margin:0">Donations are very much appreciated, but never required. Everything here is and stays free.</p></div>
+</section>
+<section id="download"><h2>Download</h2>
+<p><a class="btn primary" href="downloads/OgreBattle64-3DS-v0.1.zip">Download v0.1 (.zip, 12 MB)</a></p>
+<p><strong>No game is included.</strong> You need your own copy of the game, dumped from your own cartridge. Please don't ask for ROMs, and don't share them in issues.</p>
+
+</section>
+<section id="files"><h2>What's in the download?</h2>
+<p>Unzip the download on your computer. Here is what every file is for:</p>
+<table><tr><th>File or folder</th><th>What it is</th></tr><tr><td><code>OgreBattle64.cia</code></td><td>The app to <strong>install</strong> with FBI. After installing, the game has its own icon on the HOME Menu. This is the easiest way.</td></tr><tr><td><code>3ds/ogre64/OgreBattle64.3dsx</code></td><td>The same app for the <strong>Homebrew Launcher</strong>. Only needed if you don't want to install the .cia.</td></tr><tr><td><code>3ds/ogre64/</code></td><td>The game's own folder on the SD card. <strong>Put your ROM here</strong> (keep its original name). Saves and the log file go here too.</td></tr><tr><td><code>README.txt</code></td><td>Short install notes.</td></tr><tr><td><code>saves/ (made by the app)</code></td><td>Your saved games, in <code>/3ds/ogre64/saves/</code>.</td></tr><tr><td><code>log.txt (made by the app)</code></td><td>A log file in <code>/3ds/ogre64/</code>. Attach it when you report a bug.</td></tr></table>
+<p style="color:var(--muted)">You only need <strong>one</strong> of the two app files: the <code>.cia</code> (shows up on your HOME Menu) <em>or</em> the <code>.3dsx</code> (starts from the Homebrew Launcher). Using the <code>.cia</code> is easiest.</p>
+</section>
+<section id="install"><h2>How to install</h2>
+<p>Your 3DS needs custom firmware (Luma3DS). If you don't have it yet, follow the free guide at <a href="https://3ds.hacks.guide/">3ds.hacks.guide</a>.</p>
+<div class="grid">
+<div class="card"><h3>Option A: .cia (recommended)</h3><ol class="steps"><li>Unzip the download on your computer.</li><li>Copy the <code>3ds</code> folder to the <strong>root</strong> of your SD card (say yes to merge it).</li><li>Copy your Ogre Battle 64 ROM into <code>/3ds/ogre64/</code> on the SD card.</li><li>Copy <code>OgreBattle64.cia</code> anywhere on the SD card (for example <code>/cias/</code>).</li><li>Put the SD card back, open <strong>FBI</strong>, go to SD, find the .cia and choose <em>Install and delete CIA</em>.</li><li>Go back to the HOME Menu and start <strong>Ogre Battle 64</strong>.</li></ol></div>
+<div class="card"><h3>Option B: .3dsx</h3><ol class="steps"><li>Do steps 1 to 3 from Option A (the <code>3ds</code> folder and the ROM).</li><li>The <code>OgreBattle64.3dsx</code> is already in <code>/3ds/ogre64/</code> after copying the folder.</li><li>Open the <strong>Homebrew Launcher</strong> and start <strong>Ogre Battle 64</strong>.</li></ol></div>
+</div>
+<h3>About the ROM</h3>
+<ul><li>You need the <strong>USA, Revision 1 (also called Rev A)</strong> version of Ogre Battle 64, dumped from your own cartridge. Other versions won't work.</li>
+<li>It must be <strong>unzipped</strong>. The ending can be <code>.z64</code>, <code>.v64</code> or <code>.n64</code>. The file name doesn't matter.</li>
+<li>The best place is <code>/3ds/ogre64/</code>. The app also looks in <code>/3ds/</code>, the root of the SD card, <code>/roms/</code>, <code>/roms/n64/</code> and <code>/n64/</code>.</li></ul>
+</section>
+<section id="controls"><h2>Controls and options</h2>
+<table><tr><th>3DS button</th><th>Does</th></tr><tr><td><strong>Circle Pad</strong></td><td>Analog stick</td></tr><tr><td><strong>D-Pad</strong></td><td>D-Pad (also moves in menus)</td></tr><tr><td><strong>A</strong></td><td>A (confirm)</td></tr><tr><td><strong>B</strong></td><td>B (cancel)</td></tr><tr><td><strong>L</strong></td><td>Z</td></tr><tr><td><strong>R</strong></td><td>R</td></tr><tr><td><strong>START</strong></td><td>Start</td></tr><tr><td><strong>X / Y / ZL / ZR</strong></td><td>C-Up / C-Left / C-Down / C-Right</td></tr><tr><td><strong>SELECT</strong></td><td>Settings menu (bottom screen)</td></tr></table>
+<h3>Settings</h3>
+<table><tr><th>Option</th><th>What it does</th></tr><tr><td><strong>SELECT</strong></td><td>Opens the settings menu on the bottom screen.</td></tr><tr><td><strong>Saving</strong></td><td>Save in the game like on the N64. Saves are kept in <code>/3ds/ogre64/saves/</code>.</td></tr></table>
+</section>
+<section id="needs"><h2>Requirements</h2><ul><li><strong>New 3DS, New 3DS XL or New 2DS XL.</strong> Old 3DS, 3DS XL and 2DS are <strong>not tested</strong> and will most likely be too slow.</li><li>Custom firmware (Luma3DS) and FBI to install the .cia, or the Homebrew Launcher for the .3dsx.</li><li>Your own ROM of the game: USA, Revision 1.</li><li>Tested on a <strong>New 2DS XL</strong> and in the Azahar 3DS emulator. Other New 3DS models should work the same but haven't been tested.</li></ul></section>
+<section id="issues"><h2>Known issues</h2><ul><li><strong>Text bubbles</strong> (the speech boxes in conversations) don't show correctly yet. We're working on it.</li><li>When the world map scrolls, bits of the map can show outside the edges of the picture.</li><li>Old 3DS models are not tested.</li><li>This is a beta: other small graphics or sound bugs can happen. Please report them!</li></ul></section>
+<section id="faq"><h2>FAQ</h2><details><summary>Where do I get the game?</summary><p>From your own cartridge. You need to dump (copy) your own N64 cartridge. We can't help with finding ROMs online, and ROMs are never included here.</p></details><details><summary>It can&#x27;t find my ROM.</summary><p>Make sure it's the USA Revision 1 version, that it is unzipped (not .zip or .7z), and that it is in <code>/3ds/ogre64/</code>.</p></details><details><summary>Is this an emulator?</summary><p>No. The game's code was converted into a real 3DS program. That is why it runs much faster than an emulator would.</p></details><details><summary>Where are my saves?</summary><p>In <code>/3ds/ogre64/saves/</code>. Back up that folder to keep them.</p></details><details><summary>Do I need the .cia AND the .3dsx?</summary><p>No, just one. The .cia is easier because it gets its own HOME Menu icon.</p></details><details><summary>How do I update?</summary><p>Download the new version and install the new .cia over the old one with FBI. Your saves stay.</p></details></section>
+<section id="bugs"><h2>Report a bug</h2>
+<p>Found a problem? Please tell us! Click the button, fill in the short form and attach a photo or the log file if you can.</p>
+<p><a class="btn primary" href="https://github.com/MercuryUwU/ogre-battle-64-3ds/issues/new?template=bug_report.yml">Report a bug</a> <a class="btn" href="https://github.com/MercuryUwU/ogre-battle-64-3ds/issues">See reported bugs</a></p>
+<p style="color:var(--muted)">Helpful things to include: your 3DS model, which version of this app, what you were doing when it went wrong, and the log file <code>/3ds/ogre64/log.txt</code> from your SD card. You need a free GitHub account to post.</p>
+</section>
+<section id="progress"><h2>Project progress</h2>
+<p>This is part of a bigger project: bringing a list of classic games to the 3DS, one at a time. <strong>Ogre Battle 64 is game 2 of 51.</strong> PC games come after this list.</p>
+<div class="progress"><div class="bar"><span style="width:3.9%"></span></div><span>2 of 51 released as beta</span></div>
+<ol class="queue"><li class="done">Beetle Adventure Racing<span class="tag">Early beta</span> <a href="https://mercuryuwu.github.io/beetle-adventure-racing-3ds/" style="font-size:.8rem">page</a></li><li class="here">Ogre Battle 64: Person of Lordly Caliber<span class="tag on">this page · Beta</span></li><li class="">Hybrid Heaven</li><li class="">Quest 64</li><li class="">Super Robot Taisen 64 (English patch)</li><li class="">Fire Emblem: The Sacred Stones (GBA)</li><li class="">007: The World Is Not Enough</li><li class="">1080° Snowboarding</li><li class="">40 Winks</li><li class="">AeroGauge</li><li class="">Automobili Lamborghini</li><li class="">BattleTanx: Global Assault</li><li class="">Blast Corps</li><li class="">Body Harvest</li><li class="">Bomberman 64: The Second Attack!</li><li class="">Bomberman Hero</li><li class="">Chameleon Twist</li><li class="">ClayFighter: Sculptor&#x27;s Cut</li><li class="">ClayFighter 63⅓</li><li class="">Dr. Mario 64</li><li class="">Extreme-G</li><li class="">GT 64: Championship Edition</li><li class="">Glover</li><li class="">Harvest Moon 64</li><li class="">International Superstar Soccer 2000</li><li class="">Jet Force Gemini</li><li class="">Killer Instinct Gold</li><li class="">Mario Golf</li><li class="">Mario Party 2</li><li class="">Mario Tennis</li><li class="">Mission: Impossible</li><li class="">Mortal Kombat Trilogy</li><li class="">Road Rash 64</li><li class="">Robotron 64</li><li class="">Rocket: Robot on Wheels</li><li class="">Rush 2: Extreme Racing USA</li><li class="">Sin and Punishment (English patch)</li><li class="">Snowboard Kids</li><li class="">Snowboard Kids 2</li><li class="">Space Station Silicon Valley</li><li class="">Star Fox 64</li><li class="">Star Wars: Shadows of the Empire</li><li class="">StarCraft 64</li><li class="">Tetrisphere</li><li class="">WWF No Mercy</li><li class="">Klonoa: Empire of Dreams (GBA)</li><li class="">Metroid Fusion (GBA)</li><li class="">Sonic Advance 1, 2 and 3 (GBA)</li><li class="">Streets of Rage 2 (Genesis)</li><li class="">Driver 2 (PS1)</li><li class="">Wipeout (PS1)</li></ol>
+<p style="color:var(--muted);font-size:.9rem">The order can change, and more games may be added depending on what people ask for. Games that aren't released yet are only plans, not promises.</p>
+</section>
+
+<section id="credits"><h2>Credits and licenses</h2><ul><li>3DS port and testing: <a href="https://github.com/MercuryUwU">MercuryUwU</a></li><li><a href="https://github.com/lfarroco/ogre-battle-64-recomp">Ogre Battle 64 PC recompilation</a> by lfarroco</li><li><a href="https://github.com/N64Recomp/N64Recomp">N64Recomp</a> and N64ModernRuntime by Wiseguy and contributors</li><li><a href="https://github.com/oneup03/rt64-3ds">rt64-3ds</a> by oneup03, based on <a href="https://github.com/rt64/rt64">RT64</a></li><li><a href="https://github.com/devkitPro">devkitPro</a>, libctru and citro3d</li><li>Icon: original artwork made for this project (no game art used)</li></ul>
+<p><strong>Source code:</strong> coming soon. It will be published here once the author of the PC recompilation this port is built on has given the OK.</p>
+<p style="color:var(--muted)">Ogre Battle 64: Person of Lordly Caliber is a trademark of its owners. This is a free fan project. It is not made, approved or supported by Nintendo or the game's publishers. No game files are included or shared.</p>
+</section>
+</main>
+<footer><div class="wrap">Made by <a href="https://github.com/MercuryUwU">MercuryUwU</a> · <a href="https://github.com/MercuryUwU/ogre-battle-64-3ds">Source on GitHub</a> · <a href="https://ko-fi.com/mercuryuwu">Ko-fi</a></div></footer>
+</body></html>
