@@ -4,7 +4,7 @@
 
 The N64 strategy RPG, running natively on your New 3DS or New 2DS XL at 30 frames per second.
 
-<p><img src="images/cover.png" alt="Box cover" height="260"> <img src="images/icon-spin.gif" alt="App icon" height="260"></p>
+![cover](images/cover.png)
 
 ## Support
 
