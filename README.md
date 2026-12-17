@@ -116,6 +116,4 @@ Open a [bug report](../../issues/new?template=bug_report.yml). Please add your 3
 - [devkitPro](https://github.com/devkitPro), libctru and citro3d
 - Icon: original artwork made for this project (no game art used)
 
-**Source code:** coming soon. It will be published here once the author of the PC recompilation this port is built on has given the OK.
-
 Ogre Battle 64: Person of Lordly Caliber is a trademark of its owners. This is a free fan project, not made, approved or supported by Nintendo or the game's publishers. No game files are included or shared.
