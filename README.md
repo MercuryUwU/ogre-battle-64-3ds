@@ -88,12 +88,6 @@ Your 3DS needs custom firmware (Luma3DS). Guide: https://3ds.hacks.guide/
 - Sound freezing for a moment when a new scene loads (0.2).
 - Black title screen and white band over the clouds in the intro (0.1).
 
-## Known issues
-- Sound can still dip for a moment on some scene loads.
-- When the world map scrolls, bits of the map can show outside the edges of the picture.
-- A save state only loads in the same version that made it (states from 1.0 don't load in 1.1; use the in-game save).
-- Old 3DS / 3DS XL / 2DS: not tested, most likely too slow.
-
 ## Report a bug
 
 Open a [bug report](../../issues/new?template=bug_report.yml). Please add your 3DS model, the app version, what happened, and the log file `/3ds/ogre64/log.txt` or a photo of the screen.
