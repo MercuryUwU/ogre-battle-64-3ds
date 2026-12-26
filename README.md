@@ -12,7 +12,8 @@ Donations are very much appreciated, but never required: ☕ [ko-fi.com/mercuryu
 
 ## Download
 
-- [Download 1.1 (.zip, 25 MB)](downloads/OgreBattle64-3DS-1.1.zip)
+- [Download 1.1 (.zip, 12.4 MB)](https://github.com/MercuryUwU/ogre-battle-64-3ds/raw/main/downloads/OgreBattle64-3DS-1.1.zip): `.cia` for FBI and `.3dsx` for the Homebrew Launcher. Also on the [Releases page](../../releases/latest).
+- [Download only the .cia (7.9 MB)](https://github.com/MercuryUwU/ogre-battle-64-3ds/raw/main/downloads/OgreBattle64_3DS.cia): a direct link, so it also works with FBI's *Remote Install* (scan a QR code of this link).
 
 **No game is included.** You need your own copy of the game, dumped from your own cartridge. Please don't ask for ROMs or share them in issues.
 
